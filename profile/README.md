@@ -17,7 +17,7 @@ Actively participating in the Drips Wave program, facilitating dependency-aware 
 
 ## 🛠️ Tech Stack
 - **Smart Contracts:** Rust, Soroban (Stellar)
-- **Frontend:** React, TypeScript, TailwindCSS
+- **Frontend:** React, Next.js, TypeScript, TailwindCSS
 - **Funding Infrastructure:** Drips Network v2
 
 ## 🌍 Connect With Us
